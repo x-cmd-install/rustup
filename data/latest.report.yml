@@ -2,28 +2,28 @@ about:
   description: "The Rust toolchain installer"
   license: Apache-2.0
   homepage: https://rustup.rs/
-  head: a6611a5
+  head: c5b3a7f
   archived: false
   latestVersion: ""
   latestRelease: ""
   latestPrerelease: ""
-  collectedAt: 2026-12-01T17:25:52Z
+  collectedAt: 2026-12-02T22:31:34Z
 timeline:
   created: 2015-09-26
-  lastCommit: 2026-12-01
+  lastCommit: 2026-12-02
   lastVersion: 
   lastRelease: 
   lastPrerelease: 
 popularity:
-  star: 7153
+  star: 7161
   watcher: 104
-  fork: 1126
+  fork: 1127
   release: 0
   contributor: 464
-  pullRequest: 2825
-  issue: 2382
+  pullRequest: 2828
+  issue: 2383
 language:
-  Rust: 1188396
+  Rust: 1191899
   Shell: 43979
   HTML: 15441
   Dockerfile: 11618
@@ -34,71 +34,71 @@ language:
   Nix: 626
   Xonsh: 81
   Nu: 47
-totalBytes: 1283283
+totalBytes: 1286786
 recent:
   last30d:
-    since: 2026-11-01
+    since: 2026-11-02
     release: 0
-    mergedPR: 60
+    mergedPR: 59
     openPR: 9
-    closedIssue: 18
-    openIssue: 8
-    commit: 126
+    closedIssue: 20
+    openIssue: 7
+    commit: 139
   last60d:
-    since: 2026-10-02
+    since: 2026-10-03
     release: 0
-    mergedPR: 100
+    mergedPR: 103
     openPR: 9
-    closedIssue: 30
-    openIssue: 11
-    commit: 214
+    closedIssue: 32
+    openIssue: 10
+    commit: 227
   last90d:
-    since: 2026-09-02
+    since: 2026-09-03
     release: 0
-    mergedPR: 150
+    mergedPR: 151
     openPR: 11
-    closedIssue: 36
-    openIssue: 16
-    commit: 342
+    closedIssue: 38
+    openIssue: 15
+    commit: 355
   last180d:
-    since: 2026-06-04
+    since: 2026-06-05
     release: 0
-    mergedPR: 238
+    mergedPR: 240
     openPR: 16
-    closedIssue: 71
-    openIssue: 28
-    commit: 508
+    closedIssue: 72
+    openIssue: 26
+    commit: 521
   last360d:
-    since: 2025-12-06
+    since: 2025-12-07
     release: 0
-    mergedPR: 385
+    mergedPR: 388
     openPR: 18
-    closedIssue: 140
-    openIssue: 46
-    commit: 739
+    closedIssue: 142
+    openIssue: 45
+    commit: 752
   last720d:
-    since: 2024-12-11
+    since: 2024-12-12
     release: 0
-    mergedPR: 683
+    mergedPR: 685
     openPR: 22
-    closedIssue: 259
-    openIssue: 94
-    commit: 1393
+    closedIssue: 261
+    openIssue: 93
+    commit: 1406
 total:
   release: 0
-  mergedPR: 2392
+  mergedPR: 2395
   openPR: 31
-  closedIssue: 1986
-  openIssue: 396
-  commit: 6383
+  closedIssue: 1988
+  openIssue: 395
+  commit: 6396
 ---
 path: /home/runner/.x-repo/github.com/rust-lang/rustup
-collectedAt: 2026-12-01T17:25:56Z
+collectedAt: 2026-12-02T22:31:38Z
 loc:
   Rust:
-    code: 38576
-    comments: 1851
-    blanks: 4414
+    code: 38721
+    comments: 1852
+    blanks: 4436
     files: 83
   Svg:
     code: 3672
@@ -172,8 +172,8 @@ loc:
     files: 1
   Markdown:
     code: 0
-    comments: 4561
-    blanks: 1181
+    comments: 4562
+    blanks: 1180
     files: 38
   Text:
     code: 0
@@ -181,9 +181,9 @@ loc:
     blanks: 17
     files: 2
 total:
-  code: 46574
-  comments: 8071
-  blanks: 6461
+  code: 46719
+  comments: 8093
+  blanks: 6485
   files: 252
 ---
 date: "2026-11-16"
