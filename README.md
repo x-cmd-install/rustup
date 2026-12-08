@@ -14,13 +14,13 @@ x install rustup
 
 ## Code insight
 
-Total: **47,266** lines of code across **169** files in the top 5 languages.
+Total: **47,447** lines of code across **169** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 39,352 | 1,861 | 4,469 | 86 |
+| Rust | 39,532 | 1,875 | 4,491 | 86 |
 | Svg | 3,672 | 0 | 174 | 61 |
-| Toml | 1,004 | 40 | 95 | 10 |
+| Toml | 1,005 | 40 | 96 | 10 |
 | Yaml | 821 | 71 | 5 | 8 |
 | Sh | 748 | 142 | 126 | 4 |
 
@@ -42,22 +42,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 7,167 · **Forks**: 1,129 · **Open issues**: 2,385 · **Contributors**: 465
+- **Stars**: 7,169 · **Forks**: 1,133 · **Open issues**: 2,387 · **Contributors**: 467
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 2407 · **Open PRs**: 32 · **Closed issues**: 1989 · **Open issues**: 396 · **Commits**: 6412
+- **Releases**: 0 · **Merged PRs**: 2412 · **Open PRs**: 33 · **Closed issues**: 1992 · **Open issues**: 395 · **Commits**: 6426
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-06 | 0 | 65 | 7 | 18 | 8 | 152 |
-| last60d | 2026-10-07 | 0 | 107 | 10 | 31 | 12 | 240 |
-| 90d | 2026-09-07 | 0 | 156 | 11 | 37 | 17 | 371 |
-| last180d | 2026-06-09 | 0 | 250 | 17 | 70 | 28 | 537 |
-| 360d | 2025-12-11 | 0 | 397 | 19 | 141 | 45 | 768 |
-| last720d | 2024-12-16 | 0 | 694 | 23 | 260 | 93 | 1420 |
+| 30d | 2026-11-08 | 0 | 69 | 8 | 18 | 10 | 136 |
+| last60d | 2026-10-09 | 0 | 109 | 10 | 31 | 13 | 234 |
+| 90d | 2026-09-09 | 0 | 157 | 11 | 37 | 18 | 361 |
+| last180d | 2026-06-11 | 0 | 255 | 18 | 70 | 28 | 542 |
+| 360d | 2025-12-13 | 0 | 400 | 20 | 142 | 46 | 769 |
+| last720d | 2024-12-18 | 0 | 698 | 24 | 261 | 94 | 1432 |
 
 ## Improve this data
 
@@ -68,4 +68,4 @@ Install metadata for rustup lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261206.yml` · 2026-12-06T07:43:36Z._
+_Snapshot: `data/card/261208.yml` · 2026-12-08T12:54:01Z._
