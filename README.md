@@ -14,12 +14,12 @@ x install rustup
 
 ## Code insight
 
-Total: **47,508** lines of code across **169** files in the top 5 languages.
+Total: **47,299** lines of code across **169** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 39,593 | 1,882 | 4,495 | 86 |
-| Svg | 3,672 | 0 | 174 | 61 |
+| Rust | 39,462 | 1,876 | 4,508 | 86 |
+| Svg | 3,594 | 0 | 174 | 61 |
 | Toml | 1,005 | 40 | 96 | 10 |
 | Yaml | 821 | 71 | 5 | 8 |
 | Sh | 748 | 142 | 126 | 4 |
@@ -42,41 +42,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 7,169 · **Forks**: 1,132 · **Open issues**: 2,387 · **Contributors**: 469
+- **Stars**: 7,170 · **Forks**: 1,133 · **Open issues**: 2,389 · **Contributors**: 469
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 2414 · **Open PRs**: 31 · **Closed issues**: 1995 · **Open issues**: 392 · **Commits**: 6435
+- **Releases**: 0 · **Merged PRs**: 2416 · **Open PRs**: 31 · **Closed issues**: 1996 · **Open issues**: 393 · **Commits**: 6443
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-09 | 0 | 67 | 7 | 20 | 8 | 145 |
-| last60d | 2026-10-10 | 0 | 111 | 8 | 33 | 11 | 243 |
-| 90d | 2026-09-10 | 0 | 159 | 9 | 39 | 16 | 370 |
-| last180d | 2026-06-12 | 0 | 257 | 16 | 72 | 26 | 551 |
-| 360d | 2025-12-14 | 0 | 401 | 18 | 144 | 44 | 778 |
-| last720d | 2024-12-19 | 0 | 700 | 22 | 260 | 92 | 1441 |
-
-## Distribution status
-
-Reported by **120** distros on [repology.org](https://repology.org/project/rustup). **43** are ✅ on the latest upstream release, **64** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `1.27.1` | ⚠️ outdated |
-| Debian 14 | `1.27.1` | ⚠️ outdated |
-| Debian 13 | `1.27.1` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `1.27.1` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `1.26.0` | ⚠️ outdated |
-| Arch | `1.29.3` | ✅ latest |
-| Homebrew | `1.29.3` | ✅ latest |
-| Fedora rawhide | `1.29.3` | ✅ latest |
-| Nix unstable | `1.29.3` | ✅ latest |
-| Void | `1.29.3` | ✅ latest |
-| Alpine edge | `1.29.3` | ✅ latest |
-| openSUSE Tumbleweed | `1.29.3~0` | ✅ latest |
+| 30d | 2026-11-10 | 0 | 66 | 7 | 21 | 9 | 153 |
+| last60d | 2026-10-11 | 0 | 111 | 8 | 34 | 12 | 251 |
+| 90d | 2026-09-11 | 0 | 159 | 9 | 40 | 16 | 378 |
+| last180d | 2026-06-13 | 0 | 259 | 16 | 71 | 27 | 559 |
+| 360d | 2025-12-15 | 0 | 399 | 18 | 142 | 45 | 786 |
+| last720d | 2024-12-20 | 0 | 702 | 22 | 261 | 93 | 1449 |
 
 ## Improve this data
 
@@ -87,4 +68,4 @@ Install metadata for rustup lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261209.yml` · 2026-12-09T11:39:43Z._
+_Snapshot: `data/card/261210.yml` · 2026-12-10T14:32:43Z._
