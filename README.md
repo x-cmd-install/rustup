@@ -42,22 +42,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 7,176 · **Forks**: 1,138 · **Open issues**: 2,390 · **Contributors**: 469
+- **Stars**: 7,178 · **Forks**: 1,139 · **Open issues**: 2,390 · **Contributors**: 469
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 2426 · **Open PRs**: 33 · **Closed issues**: 1999 · **Open issues**: 391 · **Commits**: 6451
+- **Releases**: 0 · **Merged PRs**: 2428 · **Open PRs**: 32 · **Closed issues**: 2000 · **Open issues**: 390 · **Commits**: 6453
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-19 | 0 | 63 | 9 | 18 | 5 | 124 |
-| last60d | 2026-10-20 | 0 | 110 | 10 | 30 | 11 | 248 |
-| 90d | 2026-09-20 | 0 | 151 | 11 | 38 | 15 | 339 |
-| last180d | 2026-06-22 | 0 | 260 | 18 | 69 | 26 | 559 |
-| 360d | 2025-12-24 | 0 | 405 | 20 | 141 | 42 | 789 |
-| last720d | 2024-12-29 | 0 | 705 | 24 | 261 | 90 | 1439 |
+| 30d | 2026-11-20 | 0 | 63 | 8 | 19 | 4 | 95 |
+| last60d | 2026-10-21 | 0 | 110 | 9 | 30 | 10 | 220 |
+| 90d | 2026-09-21 | 0 | 151 | 10 | 39 | 14 | 305 |
+| last180d | 2026-06-23 | 0 | 262 | 17 | 70 | 25 | 557 |
+| 360d | 2025-12-25 | 0 | 407 | 19 | 141 | 41 | 788 |
+| last720d | 2024-12-30 | 0 | 706 | 23 | 262 | 88 | 1440 |
 
 ## Improve this data
 
@@ -68,4 +68,4 @@ Install metadata for rustup lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261219.yml` · 2026-12-19T05:16:48Z._
+_Snapshot: `data/card/261220.yml` · 2026-12-20T05:06:08Z._
