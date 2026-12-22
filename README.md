@@ -52,12 +52,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-21 | 0 | 62 | 8 | 17 | 4 | 96 |
-| last60d | 2026-10-22 | 0 | 110 | 9 | 30 | 10 | 221 |
-| 90d | 2026-09-22 | 0 | 152 | 10 | 39 | 14 | 306 |
-| last180d | 2026-06-24 | 0 | 262 | 17 | 70 | 25 | 558 |
-| 360d | 2025-12-26 | 0 | 408 | 19 | 141 | 41 | 789 |
-| last720d | 2024-12-31 | 0 | 707 | 23 | 261 | 88 | 1437 |
+| 30d | 2026-11-22 | 0 | 60 | 8 | 16 | 4 | 96 |
+| last60d | 2026-10-23 | 0 | 110 | 9 | 30 | 10 | 221 |
+| 90d | 2026-09-23 | 0 | 149 | 10 | 39 | 13 | 306 |
+| last180d | 2026-06-25 | 0 | 262 | 17 | 70 | 25 | 558 |
+| 360d | 2025-12-27 | 0 | 408 | 19 | 141 | 41 | 789 |
+| last720d | 2025-01-01 | 0 | 707 | 23 | 261 | 88 | 1437 |
 
 ## Improve this data
 
@@ -68,4 +68,4 @@ Install metadata for rustup lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261221.yml` · 2026-12-21T05:44:17Z._
+_Snapshot: `data/card/261222.yml` · 2026-12-22T07:06:34Z._
