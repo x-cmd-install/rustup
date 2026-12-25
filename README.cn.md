@@ -42,7 +42,7 @@ x install rustup
 
 ## 流行度
 
-- **Star**: 7,187 · **Fork**: 1,143 · **开放 issue**: 2,393 · **贡献者**: 469
+- **Star**: 7,187 · **Fork**: 1,144 · **开放 issue**: 2,393 · **贡献者**: 469
 
 ## 累计统计
 
@@ -52,12 +52,31 @@ x install rustup
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-24 | 0 | 48 | 7 | 16 | 5 | 96 |
-| last60d | 2026-10-25 | 0 | 105 | 9 | 30 | 11 | 221 |
-| 90d | 2026-09-25 | 0 | 145 | 9 | 41 | 13 | 306 |
-| last180d | 2026-06-27 | 0 | 261 | 17 | 72 | 26 | 558 |
-| 360d | 2025-12-29 | 0 | 406 | 19 | 143 | 42 | 789 |
-| last720d | 2025-01-03 | 0 | 706 | 23 | 260 | 89 | 1437 |
+| 30d | 2026-11-25 | 0 | 47 | 7 | 16 | 5 | 96 |
+| last60d | 2026-10-26 | 0 | 104 | 9 | 30 | 11 | 221 |
+| 90d | 2026-09-26 | 0 | 145 | 9 | 41 | 13 | 306 |
+| last180d | 2026-06-28 | 0 | 261 | 17 | 72 | 26 | 558 |
+| 360d | 2025-12-30 | 0 | 405 | 19 | 142 | 41 | 789 |
+| last720d | 2025-01-04 | 0 | 704 | 23 | 260 | 89 | 1436 |
+
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/rustup) 上共有 **120** 个发行版报告此项目。**21** 个 ✅ 已是最新上游版本，**85** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Debian unstable | `1.27.1` | ⚠️ outdated |
+| Debian 14 | `1.27.1` | ⚠️ outdated |
+| Debian 13 | `1.27.1` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `1.27.1` | ⚠️ outdated |
+| Ubuntu 24.04 LTS | `1.26.0` | ⚠️ outdated |
+| Arch | `1.29.4` | ✅ latest |
+| Homebrew | `1.29.4` | ✅ latest |
+| Fedora rawhide | `1.29.4` | ✅ latest |
+| Nix unstable | `1.29.3` | ⚠️ outdated |
+| Void | `1.29.4` | ✅ latest |
+| Alpine edge | `1.29.4` | ✅ latest |
+| openSUSE Tumbleweed | `1.29.4~0` | ✅ latest |
 
 ## 改进这些数据
 
@@ -68,4 +87,4 @@ rustup 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261224.yml` · 2026-12-24T06:10:52Z._
+_数据快照: `data/card/261225.yml` · 2026-12-25T06:06:03Z._
