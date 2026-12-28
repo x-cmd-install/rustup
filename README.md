@@ -42,22 +42,41 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 7,188 · **Forks**: 1,145 · **Open issues**: 2,395 · **Contributors**: 469
+- **Stars**: 7,191 · **Forks**: 1,146 · **Open issues**: 2,397 · **Contributors**: 469
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 2429 · **Open PRs**: 34 · **Closed issues**: 2002 · **Open issues**: 393 · **Commits**: 6454
+- **Releases**: 0 · **Merged PRs**: 2429 · **Open PRs**: 35 · **Closed issues**: 2002 · **Open issues**: 395 · **Commits**: 6454
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-27 | 0 | 44 | 8 | 10 | 6 | 96 |
-| last60d | 2026-10-28 | 0 | 102 | 11 | 29 | 12 | 221 |
-| 90d | 2026-09-28 | 0 | 142 | 11 | 41 | 15 | 306 |
-| last180d | 2026-06-30 | 0 | 253 | 19 | 70 | 28 | 558 |
-| 360d | 2026-01-01 | 0 | 405 | 21 | 141 | 42 | 789 |
-| last720d | 2025-01-06 | 0 | 703 | 25 | 260 | 91 | 1435 |
+| 30d | 2026-11-28 | 0 | 41 | 9 | 10 | 8 | 43 |
+| last60d | 2026-10-29 | 0 | 100 | 12 | 28 | 14 | 198 |
+| 90d | 2026-09-29 | 0 | 139 | 12 | 40 | 17 | 295 |
+| last180d | 2026-07-01 | 0 | 252 | 20 | 70 | 30 | 535 |
+| 360d | 2026-01-02 | 0 | 405 | 22 | 141 | 44 | 786 |
+| last720d | 2025-01-07 | 0 | 702 | 26 | 259 | 93 | 1431 |
+
+## Distribution status
+
+Reported by **120** distros on [repology.org](https://repology.org/project/rustup). **23** are ✅ on the latest upstream release, **83** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Debian unstable | `1.27.1` | ⚠️ outdated |
+| Debian 14 | `1.27.1` | ⚠️ outdated |
+| Debian 13 | `1.27.1` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `1.27.1` | ⚠️ outdated |
+| Ubuntu 24.04 LTS | `1.26.0` | ⚠️ outdated |
+| Arch | `1.29.4` | ✅ latest |
+| Homebrew | `1.29.4` | ✅ latest |
+| Fedora rawhide | `1.29.4` | ✅ latest |
+| Nix unstable | `1.29.4` | ✅ latest |
+| Void | `1.29.4` | ✅ latest |
+| Alpine edge | `1.29.4` | ✅ latest |
+| openSUSE Tumbleweed | `1.29.4~0` | ✅ latest |
 
 ## Improve this data
 
@@ -68,4 +87,4 @@ Install metadata for rustup lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261227.yml` · 2026-12-27T05:49:55Z._
+_Snapshot: `data/card/261228.yml` · 2026-12-28T06:42:05Z._
