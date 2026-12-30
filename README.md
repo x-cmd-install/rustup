@@ -14,11 +14,11 @@ x install rustup
 
 ## Code insight
 
-Total: **47,449** lines of code across **169** files in the top 5 languages.
+Total: **47,450** lines of code across **169** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 39,614 | 1,884 | 4,516 | 86 |
+| Rust | 39,615 | 1,884 | 4,516 | 86 |
 | Svg | 3,594 | 0 | 174 | 61 |
 | Toml | 1,005 | 40 | 96 | 10 |
 | Yaml | 819 | 71 | 5 | 8 |
@@ -42,22 +42,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 7,195 · **Forks**: 1,146 · **Open issues**: 2,397 · **Contributors**: 469
+- **Stars**: 7,198 · **Forks**: 1,147 · **Open issues**: 2,397 · **Contributors**: 469
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 2429 · **Open PRs**: 36 · **Closed issues**: 2002 · **Open issues**: 395 · **Commits**: 6454
+- **Releases**: 0 · **Merged PRs**: 2430 · **Open PRs**: 36 · **Closed issues**: 2002 · **Open issues**: 395 · **Commits**: 6456
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-29 | 0 | 40 | 10 | 8 | 8 | 43 |
-| last60d | 2026-10-30 | 0 | 98 | 13 | 28 | 14 | 198 |
-| 90d | 2026-09-30 | 0 | 138 | 13 | 40 | 17 | 295 |
-| last180d | 2026-07-02 | 0 | 250 | 21 | 69 | 29 | 535 |
-| 360d | 2026-01-03 | 0 | 405 | 23 | 141 | 44 | 786 |
-| last720d | 2025-01-08 | 0 | 702 | 27 | 259 | 93 | 1430 |
+| 30d | 2026-11-30 | 0 | 36 | 10 | 7 | 8 | 45 |
+| last60d | 2026-10-31 | 0 | 98 | 13 | 28 | 14 | 200 |
+| 90d | 2026-10-01 | 0 | 139 | 13 | 40 | 17 | 297 |
+| last180d | 2026-07-03 | 0 | 251 | 21 | 69 | 29 | 537 |
+| 360d | 2026-01-04 | 0 | 406 | 23 | 141 | 44 | 788 |
+| last720d | 2025-01-09 | 0 | 703 | 27 | 258 | 92 | 1432 |
 
 ## Improve this data
 
@@ -68,4 +68,4 @@ Install metadata for rustup lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261229.yml` · 2026-12-29T07:14:19Z._
+_Snapshot: `data/card/261230.yml` · 2026-12-30T06:34:42Z._
