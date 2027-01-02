@@ -2,22 +2,22 @@ about:
   description: "The Rust toolchain installer"
   license: Apache-2.0
   homepage: https://rustup.rs/
-  head: 6329136
+  head: 390a7a0
   archived: false
   latestVersion: ""
   latestRelease: ""
   latestPrerelease: ""
-  collectedAt: 2027-01-01T06:58:46Z
+  collectedAt: 2027-01-02T06:25:13Z
 timeline:
   created: 2015-09-26
-  lastCommit: 2026-12-29
+  lastCommit: 2027-01-01
   lastVersion: 
   lastRelease: 
   lastPrerelease: 
 popularity:
-  star: 7200
+  star: 7203
   watcher: 104
-  fork: 1148
+  fork: 1150
   release: 0
   contributor: 469
   pullRequest: 2875
@@ -37,63 +37,63 @@ language:
 totalBytes: 1325167
 recent:
   last30d:
-    since: 2026-12-02
+    since: 2026-12-03
     release: 0
-    mergedPR: 33
-    openPR: 10
+    mergedPR: 28
+    openPR: 9
     closedIssue: 6
-    openIssue: 8
-    commit: 45
+    openIssue: 7
+    commit: 46
   last60d:
-    since: 2026-11-02
+    since: 2026-11-03
     release: 0
-    mergedPR: 94
-    openPR: 14
-    closedIssue: 27
-    openIssue: 14
-    commit: 200
+    mergedPR: 93
+    openPR: 13
+    closedIssue: 26
+    openIssue: 13
+    commit: 201
   last90d:
-    since: 2026-10-03
+    since: 2026-10-04
     release: 0
-    mergedPR: 138
-    openPR: 14
+    mergedPR: 139
+    openPR: 13
     closedIssue: 40
     openIssue: 16
-    commit: 297
+    commit: 298
   last180d:
-    since: 2026-07-05
+    since: 2026-07-06
     release: 0
     mergedPR: 250
-    openPR: 22
+    openPR: 21
     closedIssue: 69
     openIssue: 29
-    commit: 537
+    commit: 538
   last360d:
-    since: 2026-01-06
+    since: 2026-01-07
     release: 0
     mergedPR: 403
-    openPR: 24
+    openPR: 23
     closedIssue: 141
     openIssue: 44
-    commit: 788
+    commit: 789
   last720d:
-    since: 2025-01-11
+    since: 2025-01-12
     release: 0
-    mergedPR: 702
-    openPR: 28
+    mergedPR: 703
+    openPR: 27
     closedIssue: 256
-    openIssue: 92
-    commit: 1430
+    openIssue: 91
+    commit: 1431
 total:
   release: 0
-  mergedPR: 2430
-  openPR: 37
+  mergedPR: 2431
+  openPR: 36
   closedIssue: 2002
   openIssue: 395
-  commit: 6456
+  commit: 6457
 ---
 path: /home/runner/.x-repo/github.com/rust-lang/rustup
-collectedAt: 2027-01-01T06:58:49Z
+collectedAt: 2027-01-02T06:25:16Z
 loc:
   Rust:
     code: 39615
